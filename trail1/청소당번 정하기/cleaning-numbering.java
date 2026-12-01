@@ -1,0 +1,18 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int classCnt = 0, hallCnt = 0, toiletCnt = 0;
+        for(int i = 1; i <= n; i++){
+            if(i % 2 == 0 && i % 3 != 0 && i % 12 != 0){
+                classCnt++;
+            }else if(i % 3 == 0 && i % 12 != 0){
+                hallCnt++;
+            }else if(i % 12 == 0){
+                toiletCnt++;
+            }
+        }
+        System.out.printf("%d %d %d", classCnt, hallCnt, toiletCnt);
+    }
+}
